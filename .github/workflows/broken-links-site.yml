@@ -34,4 +34,10 @@ jobs:
         with:
           fail: true
           failIfEmpty: true
-          args: --offline --root-dir "$GITHUB_WORKSPACE/_site" --index-files index.html --verbose --no-progress '_site/ofc-ml-challenge/**/*.html'
+          lycheeVersion: v0.24.2
+          # Unlinked theme demos retain inherited sample links; preserve their content.
+          args: >-
+            --offline --root-dir '${{ github.workspace }}/_site' --index-files index.html
+            --exclude-path '_site/ofc-ml-challenge/books/the_godfather/index.html'
+            --exclude-path '_site/ofc-ml-challenge/people/index.html'
+            --verbose --no-progress '_site/ofc-ml-challenge/**/*.html'
