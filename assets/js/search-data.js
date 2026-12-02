@@ -23,6 +23,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/ofc-ml-challenge/call-for-submission/";
           },
+        },{id: "nav-ofc-2027-ml-challenge",
+          title: "OFC 2027 ML Challenge",
+          description: "Fibre-optic vehicle detection using DAS, polarisation sensing and SOP fusion.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ofc-ml-challenge/2027/";
+          },
         },{id: "post-a-post-with-plotly-js",
         
           title: "a post with plotly.js",
