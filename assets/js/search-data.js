@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-ofc-2027-ml-challenge",
           title: "OFC 2027 ML Challenge",
-          description: "Fibre-optic vehicle detection using DAS, polarisation sensing and SOP fusion.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/ofc-ml-challenge/2027/";
