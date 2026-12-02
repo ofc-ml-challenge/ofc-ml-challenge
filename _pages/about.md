@@ -38,12 +38,12 @@ Congratulations to the **SJTU team from Shanghai Jiao Tong University** for winn
 
 The SJTU team achieved the best overall performance among all four teams in the live competition:
 
-| Category | Weighted Loss |
-| :--- | :---: |
-| Aging | 0.13 |
-| SHB | 0.08 |
-| Unseen | 0.10 |
-| **Overall** | **0.11** |
+| Category    | Weighted Loss |
+| :---------- | :-----------: |
+| Aging       |     0.13      |
+| SHB         |     0.08      |
+| Unseen      |     0.10      |
+| **Overall** |   **0.11**    |
 
 Stay tuned for the **OFC 2027 ML Challenge** — we look forward to seeing even more teams push the frontier of machine learning for optical networks!
 

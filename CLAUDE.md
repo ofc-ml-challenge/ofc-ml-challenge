@@ -84,11 +84,12 @@ npx prettier --write .   # Fix formatting
 ## Page Front Matter
 
 Pages in `_pages/` use YAML front matter:
+
 ```yaml
 ---
-layout: about      # Layout template from _layouts/
-title: about       # Page title
-permalink: /       # URL path
+layout: about # Layout template from _layouts/
+title: about # Page title
+permalink: / # URL path
 ---
 ```
 
