@@ -54,3 +54,4 @@ _styles: |
 <section class="prose section"><p class="eyebrow">Recognition</p><h2>Awards</h2><ul class="spaced"><li>An invitation for the winning team to contribute papers to the <strong>IEEE/Optica Journal of Optical Communications and Networking (JOCN)</strong>.</li><li>A <strong>dedicated repository</strong> hosting the challenge results and leaderboard.</li><li>Further awards to be announced.</li></ul></section>
 <section class="closing"><h2>Questions about participating?</h2><p>For the challenge, datasets or submission process, contact <a href="mailto:Han.jing@bristol.ac.uk">Han.jing@bristol.ac.uk</a> and <a href="mailto:xuewen.chen@bristol.ac.uk">xuewen.chen@bristol.ac.uk</a>.</p><a class="button secondary" href="https://nechoyan.github.io/ofc-2027-ml-challenge/team.html#support">Contact and support</a></section>
 </div>
+
